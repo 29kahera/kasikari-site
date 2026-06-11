@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カシカリ｜友達との貸し借りをシンプルに記録・可視化する無料アプリ</title>
+  <meta name="description" content="「あの1,000円返してもらったっけ？」をなくす貸し借り記録アプリ。お金・物・サービスの貸し借りを無料・無制限で記録。ログイン不要、QRで友達と同期。学生に人気のシンプル設計。">
+  <meta name="keywords" content="貸し借り,アプリ,記録,割り勘,立て替え,お金,管理,メモ,友達,無料,カシカリ">
+  <link rel="icon" type="image/png" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <!-- OGP -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="カシカリ｜貸し借りをシンプルに可視化">
+  <meta property="og:description" content="お金・物・サービスの貸し借りを無料・無制限で記録。ログイン不要、QRで友達と同期。">
+  <meta property="og:image" content="https://29kahera.github.io/kasikari-site/assets/icon.png">
+  <meta property="og:url" content="https://29kahera.github.io/kasikari-site/">
+  <meta name="twitter:card" content="summary">
+
+  <!-- 構造化データ（ASO/SEO） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "カシカリ",
+    "operatingSystem": "iOS",
+    "applicationCategory": "FinanceApplication",
+    "description": "友達とのお金・物・サービスの貸し借りをシンプルに記録・可視化する無料アプリ",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./">
+      <img src="assets/icon-192.png" alt="カシカリのアイコン">
+      <span>カシカリ</span>
+    </a>
+    <nav class="nav">
+      <a href="#features">特徴</a>
+      <a href="#how">使い方</a>
+      <a href="#pro">Pro</a>
+      <a href="#faq">FAQ</a>
+      <a href="support.html">サポート</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <h1>「あの1,000円、<br>返してもらったっけ？」<br>を、<span class="accent-lend">なくす</span>。</h1>
+      <p class="lead">
+        カシカリは、友達との<strong>お金・物・サービスの貸し借り</strong>を<br>
+        シンプルに記録・可視化する無料アプリ。<br>
+        ログイン不要、ひらいて3タップで記録完了。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#" id="appstore-link">App Storeでダウンロード（近日公開）</a>
+        <a class="btn btn-ghost" href="#features">詳しく見る</a>
+      </div>
+      <p class="note">記録は無制限・ずっと無料。広告非表示などの便利機能だけPro（月280円）。</p>
+    </div>
+
+    <!-- CSSだけのアプリ画面モック -->
+    <div class="phone" aria-hidden="true">
+      <div class="app-title">カシカリ</div>
+      <div class="summary">
+        <div><div class="label">貸し</div><div class="val lend">¥8,200</div></div>
+        <div><div class="label">借り</div><div class="val borrow">¥3,000</div></div>
+        <div><div class="label">純収支</div><div class="val lend">+¥5,200</div></div>
+      </div>
+      <div class="tx">
+        <div class="ico lend">¥</div>
+        <div><div class="who">田中 太郎</div><div class="what">ランチ代</div></div>
+        <div class="amount" style="color:var(--coral)">¥3,000</div>
+      </div>
+      <div class="tx">
+        <div class="ico borrow">¥</div>
+        <div><div class="who">佐藤 みき</div><div class="what">映画チケット</div></div>
+        <div class="amount" style="color:var(--green)">¥1,800</div>
+      </div>
+      <div class="tx">
+        <div class="ico lend">📦</div>
+        <div><div class="who">鈴木 けん</div><div class="what">ジャンプ最新刊</div></div>
+        <div class="amount" style="color:var(--coral); font-size:11px">本（貸）</div>
+      </div>
+      <div class="tx">
+        <div class="ico lend">🤝</div>
+        <div><div class="who">田中 太郎</div><div class="what">引っ越し手伝い</div></div>
+        <div class="amount" style="color:var(--coral); font-size:11px">サービス（貸）</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <h2 class="section-title">ぜんぶ無料。だから広がる。</h2>
+    <p class="section-sub">基本機能に制限はありません。記録は何件でも、ずっと無料。</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="emoji">⚡️</div>
+        <h3>ログイン不要ですぐ使える</h3>
+        <p>面倒な会員登録はナシ。アプリを開いて名前を入れるだけ。貸し借りの記録は3タップで完了します。</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">💰</div>
+        <h3>お金も、物も、おごりも</h3>
+        <p>現金だけじゃない。マンガ・ゲーム・傘などの「物」、おごりや手伝いの「サービス」も記録できます。</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">👥</div>
+        <h3>QRで友達と同期</h3>
+        <p>友達もカシカリを使っていれば、QRを見せ合うだけで連携。取引の記録も完了も自動で相手に反映されます。</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">✅</div>
+        <h3>返してもらったらスワイプ</h3>
+        <p>精算はスワイプ1回。承認待ちなどの面倒な手続きはありません。リマインダーや催促もしない、気まずくならない設計。</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">📊</div>
+        <h3>誰にいくら、がひと目で</h3>
+        <p>友達ごとに貸し合計・借り合計・差額を自動集計。「結局いくら貸してるんだっけ？」に即答できます。</p>
+      </div>
+      <div class="feature-card">
+        <div class="emoji">☁️</div>
+        <h3>iCloudで自動バックアップ</h3>
+        <p>機種変更してもデータはそのまま。写真は端末の中だけに保存され、外部に送信されません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="steps">
+  <div class="container">
+    <h2 class="section-title">使い方はかんたん</h2>
+    <p class="section-sub">覚えることは、ほぼありません。</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>＋で記録</h3>
+        <p>貸した/借りた、カテゴリ、金額か品名を入れるだけ。</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>QRで友達と連携</h3>
+        <p>相手もアプリがあれば記録が自動で共有されます（任意）。</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>一覧でチェック</h3>
+        <p>誰に・いくら・何を貸しているか、ホームでいつでも確認。</p>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <h3>返ってきたらスワイプ</h3>
+        <p>完了にすると相手の画面にも自動で反映されます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pro">
+  <div class="container">
+    <h2 class="section-title">もっと便利に使うなら Pro</h2>
+    <p class="section-sub">課金しなくても、すべての基本機能が無制限で使えます。</p>
+    <div class="pro-card">
+      <div>
+        <h3>カシカリ Pro</h3>
+        <div class="price">¥280<small> / 月・いつでも解約OK</small></div>
+      </div>
+      <ul>
+        <li>広告を非表示に</li>
+        <li>取引内のキーワード検索</li>
+        <li>ソート（新旧順・金額順）とフィルター</li>
+        <li>CSVエクスポート（Excel対応）</li>
+      </ul>
+    </div>
+    <p class="free-banner">※ 記録件数・友達数・履歴保存はすべて無料版でも無制限です。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container" style="max-width:760px">
+    <h2 class="section-title">よくある質問</h2>
+    <details>
+      <summary>本当に無料で使えますか？</summary>
+      <p>はい。取引の記録・友達連携・収支サマリーなどの基本機能は、件数無制限ですべて無料です。Proは広告非表示や検索などの「あったら便利」な機能だけです。</p>
+    </details>
+    <details>
+      <summary>相手がアプリを持っていなくても使えますか？</summary>
+      <p>使えます。友達は名前だけで手動作成でき、自分用のメモとして記録できます。後から相手がアプリを入れたら、過去の記録ごと連携できます。</p>
+    </details>
+    <details>
+      <summary>リマインダーや催促の通知は送られますか？</summary>
+      <p>送られません。カシカリは「可視化」に特化したアプリです。返済の催促はアプリの外で、あなたのタイミングでどうぞ。</p>
+    </details>
+    <details>
+      <summary>データはどこに保存されますか？</summary>
+      <p>取引データは端末とあなたのiCloudに保存されます。友達連携を使う場合のみ、共有に必要な最小限の情報が暗号化された通信でサーバーを経由します。写真は端末の外に出ません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    </details>
+    <details>
+      <summary>機種変更してもデータは残りますか？</summary>
+      <p>同じApple IDでiCloudにログインしていれば、自動で引き継がれます。</p>
+    </details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong style="color:#fff">カシカリ</strong> — 貸し借り可視化アプリ<br>
+      © 2026 KasiKari
+    </div>
+    <div>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="support.html">サポート</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

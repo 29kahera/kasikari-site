@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>友達招待｜カシカリ</title>
+  <meta name="description" content="カシカリの友達招待リンクです。アプリで開いて友達になりましょう。">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./">
+      <img src="assets/icon-192.png" alt="カシカリのアイコン">
+      <span>カシカリ</span>
+    </a>
+  </div>
+</header>
+
+<main class="page invite-hero">
+  <img src="assets/icon.png" alt="カシカリ">
+  <h1>カシカリの友達招待が<br>届いています 🎉</h1>
+  <p style="margin-top:14px">アプリで開くと友達リクエストを送れます。<br>貸し借りの記録が自動で共有されるようになります。</p>
+
+  <p><a class="btn btn-primary" id="open-app" href="#">アプリで開く</a></p>
+  <p style="font-size:13px; margin-top:18px">
+    アプリをまだ入れていない場合は<br>
+    <a id="appstore" href="#">App Storeからダウンロード（近日公開）</a>してから、<br>もう一度このリンクを開いてください。
+  </p>
+
+  <div class="card" id="no-uid" style="display:none; text-align:left">
+    <p>⚠️ このリンクには招待情報が含まれていません。送ってくれた友達に、アプリの「友達連携」画面からもう一度リンクを共有してもらってください。</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© 2026 KasiKari</div>
+    <div><a href="./">ホーム</a></div>
+  </div>
+</footer>
+
+<script>
+  // ?uid=XXX をアプリのカスタムスキームに引き渡す
+  const params = new URLSearchParams(location.search);
+  const uid = params.get("uid");
+  const openBtn = document.getElementById("open-app");
+  if (uid && /^[A-Za-z0-9_-]{10,128}$/.test(uid)) {
+    openBtn.href = "kasikari://friend?uid=" + encodeURIComponent(uid);
+  } else {
+    openBtn.style.display = "none";
+    document.getElementById("no-uid").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
